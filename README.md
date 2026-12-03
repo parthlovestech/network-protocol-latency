@@ -40,8 +40,3 @@ with latency measurements recorded in CSV files.
 The project investigates how connection establishment, encryption,
 protocol overhead, and connection reuse affect application-level
 request-response latency.
-
-## Academic Context
-
-Originally developed as part of CS331: Computer Networks,
-Colby College, Fall 2026.
