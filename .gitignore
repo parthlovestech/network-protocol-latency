@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node.js
+node_modules/
+
+# Certificates and private keys
+certs/
+*.pem
+*.key
+
+# Environment variables
+.env
+
+# Redundant experimental data
+results_baseline/
+
+# Archives
+*.zip
